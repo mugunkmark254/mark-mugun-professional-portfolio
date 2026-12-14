@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f8f5"/>
+  <rect x="70" y="70" width="12" height="490" fill="#176b4a"/>
+  <text x="125" y="175" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="5" fill="#176b4a">KENYA · TECHNOLOGY</text>
+  <text x="120" y="300" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="-3" fill="#17211d">MARK MUGUN</text>
+  <text x="125" y="375" font-family="Arial,sans-serif" font-size="34" fill="#53605a">Technology Builder · Computer Science Student</text>
+  <text x="125" y="455" font-family="Arial,sans-serif" font-size="25" fill="#176b4a">Documented projects · CCTV systems · Digital products</text>
+  <text x="125" y="535" font-family="Arial,sans-serif" font-size="20" letter-spacing="2" fill="#65716b">ELDORET, KENYA · MARKMUGUN.IS-A.DEV</text>
+</svg>
