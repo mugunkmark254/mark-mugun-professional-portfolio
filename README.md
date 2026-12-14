@@ -15,7 +15,7 @@ Static website. Deploy from the repository root on Vercel. No framework build is
 ## SEO
 - Canonical URL: https://markmugun.is-a.dev/
 - Submit https://markmugun.is-a.dev/sitemap.xml in Google Search Console.
-- Google Search Console HTML verification is intentionally not included yet: the exact downloaded verification file is required. Do not create a substitute token.
+- Google Search Console ownership is verified using the exact meta tag provided by Google; the tag is present in the deployed homepage.
 
 ## Accuracy
 Taydence Integrated Solutions is founder-led and currently unregistered. CCTV and electronic security are its current operational services; software and other digital solutions remain in development.
