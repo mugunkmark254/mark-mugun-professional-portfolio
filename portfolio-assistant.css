@@ -1,0 +1,21 @@
+/* Mark Mugun portfolio assistant */
+.portfolio-chat-launch{position:fixed;right:22px;bottom:22px;z-index:80;border:0;border-radius:999px;background:#145b40;color:#fff;padding:13px 18px;font:700 13px Inter,system-ui;box-shadow:0 12px 32px rgba(12,55,36,.24);cursor:pointer}
+.portfolio-chat-launch:hover{transform:translateY(-2px)}
+.portfolio-chat{position:fixed;right:22px;bottom:82px;z-index:81;width:min(370px,calc(100vw - 28px));height:min(520px,calc(100dvh - 115px));display:none;flex-direction:column;overflow:hidden;border:1px solid rgba(39,75,56,.18);border-radius:18px;background:rgba(250,252,249,.97);box-shadow:0 24px 70px rgba(17,39,27,.22);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.portfolio-chat.open{display:flex}
+.portfolio-chat-head{display:flex;align-items:center;justify-content:space-between;padding:16px 17px;background:#153f2e;color:white}
+.portfolio-chat-head strong{display:block;font:750 14px Manrope,Inter,sans-serif}
+.portfolio-chat-head small{display:block;margin-top:3px;color:#d3e4d8;font:11px Inter,sans-serif}
+.portfolio-chat-close{border:0;background:transparent;color:white;font-size:23px;cursor:pointer}
+.portfolio-chat-log{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:11px}
+.portfolio-chat-msg{max-width:90%;padding:11px 13px;border-radius:13px;font:13px/1.55 Inter,system-ui;white-space:pre-wrap;overflow-wrap:anywhere}
+.portfolio-chat-msg.bot{align-self:flex-start;background:#eaf1eb;color:#24362c;border-bottom-left-radius:4px}
+.portfolio-chat-msg.user{align-self:flex-end;background:#176b4a;color:white;border-bottom-right-radius:4px}
+.portfolio-chat-prompts{display:flex;gap:7px;flex-wrap:wrap;padding:0 14px 12px}
+.portfolio-chat-prompts button{border:1px solid #d5e1d7;background:white;color:#24543b;border-radius:999px;padding:7px 10px;font:11px Inter,sans-serif;cursor:pointer}
+.portfolio-chat-form{display:flex;gap:8px;padding:12px;border-top:1px solid #e0e8e1}
+.portfolio-chat-form input{min-width:0;flex:1;border:1px solid #d5e1d7;border-radius:9px;padding:11px;font:13px Inter,sans-serif;background:white;color:#17251f}
+.portfolio-chat-form button{border:0;border-radius:9px;padding:0 14px;background:#145b40;color:white;font:700 12px Inter,sans-serif;cursor:pointer}
+.portfolio-chat-note{padding:0 14px 10px;color:#748078;font:10px/1.4 Inter,sans-serif}
+@media(max-width:520px){.portfolio-chat-launch{right:14px;bottom:14px}.portfolio-chat{right:14px;bottom:72px;width:calc(100vw - 28px);height:min(520px,calc(100dvh - 95px))}}
+@media(prefers-reduced-motion:reduce){.portfolio-chat-launch:hover{transform:none}}
